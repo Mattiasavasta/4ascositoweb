@@ -1,5 +1,5 @@
 body {
-	background-color: #f5f5f5;
+	background-color: light blue;
 	font-family: platfair display semi grassetto, sans-serif;
 	color: #222222;
 }
@@ -20,7 +20,7 @@ nav a {
 }
 pulsante {
 	display: inline-block;
-	background-color: #174a7e;
+	background-color: light blue;
 	color: white;
 	padding: 12 px 20 px;
 	border-radius: 8 px;
